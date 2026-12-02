@@ -85,7 +85,7 @@ We meet **every week on Fridays at 3:00 PM ET**.
 | Spring Break | March 14 | <p align="center"></p> |
 | Orlando | March 21 | <p align="center"></p> |
 | nic | March 28 | <p align="center"></p> |
-| Mason | April 4 | <p align="center"></p> |
+| Mason | April 4 | <a href="https://doi.org/10.1017/pab.2024.30" target="_blank">The extended common cause: causal links between punctuated evolution and sedimentary processes</a> |
 | Kathy | April 11 | <p align="center"></p> |
 | Eliza | April 18 | <p align="center"></p> |
 | Kerry | April 25 | <p align="center"></p> |
@@ -98,7 +98,7 @@ We meet **every week on Fridays at 3:00 PM ET**.
 
 | Presenter | Date | Paper |
 |------------|------|-------|
-| Mason/Opener | August 30 | <p align="center">—</p> |
+| Mason/Opener | August 30 | <a href="https://doi.org/10.1038/s41586-024-07159-9" target="_blank">The evolution of menopause in toothed whales</a> |
 | Caleb | September 6 | <p align="center">—</p> |
 | Brian Waldron | September 13 | <p align="center">—</p> |
 | Katherine Porras | September 20 | <p align="center">—</p> |
@@ -107,7 +107,7 @@ We meet **every week on Fridays at 3:00 PM ET**.
 | Fall Break Weekend | October 11 | <p align="center">—</p> |
 | Camilo | October 18 | <p align="center">—</p> |
 | Orlando | October 25 | <p align="center">—</p> |
-| Jay Margolis | November 1 | <p align="center">—</p> |
+| Jay Margolis | November 1 | <a href="https://www.pnas.org/doi/10.1073/pnas.2217692120" target="_blank">Evolutionary predictors of the specific colors of birds</a> |
 | Neha Tiwari | November 8 | <p align="center">—</p> |
 | Tincho | November 15 | <p align="center">—</p> |
 | Benedicta | November 22 | <p align="center">—</p> |
