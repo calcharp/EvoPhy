@@ -12,6 +12,27 @@ We meet **every week on Fridays at 3:00 PM ET**.
 ## 🧾 Past Meetings
 
 <details open>
+<summary><strong>Fall 2026</strong></summary>
+
+| Presenter | Date | Paper |
+|------------|------|-------|
+| Josef Uyeda | September 4, 2026 | <a href="https://academic.oup.com/evolinnean/advance-article/doi/10.1093/evolinnean/kzag023/8757727" target="_blank">Mapping the possible: Developmental Coarse-Graining for Evolutionary Prediction</a> |
+| Emma White | September 11 | <a href="https://www.nature.com/articles/s41467-024-54302-1" target="_blank">Observing character displacement from process to pattern in a novel vertebrate community</a> |
+| Eliza Tarimo | September 18 | <a href="https://doi.org/10.1073/pnas.2520645123" target="_blank">Cooperation and the evolution of bacterial niche breadth</a> |
+| Valentina | September 25 | <a href="https://www.science.org/doi/10.1126/science.abf6505" target="_blank">Early origin of sweet perception in the songbird radiation</a> |
+| Jeremy Summers | October 2 | <a href="https://doi.org/10.1038/s41559-026-03110-5" target="_blank">Rates of passerine body plan evolution in time and space</a> |
+| Fall Break | October 9 | <p align="center">—</p> |
+| Analorena Cifuentes | October 16 | <a href="https://doi.org/10.1038/s41564-024-01884-7" target="_blank">A compendium of 8,176 bat RNA viral metagenomes reveals ecological drivers and circulation dynamics</a> |
+| Isiah - Draghi lab | October 23 | <a href="https://doi.org/10.1093/sysbio/syad022" target="_blank">Effect of Host-Switching on the Ecological and Evolutionary Patterns of Parasites</a> |
+| Halloween | October 30 | <p align="center">—</p> |
+| Kathy | November 6 | <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2425898122" target="_blank">Long-term evolutionary persistence of a cryptic color polymorphism in frogs</a> |
+| Caleb Charpentier | November 13 | <a href="https://doi.org/10.1038/s42003-024-06376-2" target="_blank">Male and female contributions to diversity among birdwing butterfly images</a> |
+| Shih-Na | November 20 | <a href="https://doi.org/10.64898/2026.09.29.755513" target="_blank">Order invariance of fitness makes evolution predictable despite strong history-dependent effects</a> |
+| Thanksgiving Break | November 27 | <p align="center">—</p> |
+| Caleb Charpentier | December 4 | <a href="https://arxiv.org/pdf/2609.15240v1" target="_blank">Generating the Unheard: Phylogeny-Guided Latent Generation for Ancestral Sound Reconstruction</a> |
+</details>
+
+<details>
 <summary><strong>Spring 2026</strong></summary>
 
 | Presenter | Date | Paper |
